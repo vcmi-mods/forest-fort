@@ -4,7 +4,7 @@
 		"boat" : "boatCastle",
 		"creatureBackground" : { "120px" : "forest-fort/creature-bg-120px", "130px" : "forest-fort/creature-bg-130px" },
 		"name" : "Forest fort",
-		"nativeTerrain" : "grass",
+		"nativeTerrain" : ["grass"],
 		"town" :
 		{
 			"musicTheme" : ["music/forest-fort/theme"],
