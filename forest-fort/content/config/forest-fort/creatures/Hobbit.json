@@ -85,7 +85,7 @@
 			{
 				"type" : "LUCK",
 				"val" : 1,
-				"valueType" : "INDEPENDENT_MAX"
+				"valueType" : "AT_LEAST"
 			}
 		},
 		"stackExperience" :
@@ -135,8 +135,12 @@
 			{
 				"bonus" :
 				{
-					"type" : "ENCHANTED",
-					"subtype" : "spell.slayer"
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {
+						"spell" : "core:slayer",
+						"massive" : false
+					}
 				},
 				"values" : [ 0, 0, 0, 1, 1, 1, 2, 2, 3, 3 ]	
 			},

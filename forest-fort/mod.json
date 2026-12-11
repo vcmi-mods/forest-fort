@@ -1,4 +1,7 @@
 {
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
 	"name" : "Forest fort town",
 	"description" : "A town focused on forest creatures.",
 	"author" : "Agon",
