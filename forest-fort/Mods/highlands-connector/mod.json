@@ -1,24 +1,22 @@
 {
-    "name" : "Highlands connector",
-    "description" : "This submod makes Highlands terrain native to Forest fort faction.",
+	"name" : "Highlands connector",
+	"description" : "This submod makes Highlands terrain native to Forest fort faction.",
 	"modType" : "Compatibility",
-    "version" : "1.0",
-    "author" : "",
-    "contact" : "none",
-	"changelog" :
-	{
-		"1.0"   : [ "Initial release" ]
+	"version" : "1.0",
+	"author" : "",
+	"contact" : "none",
+	"changelog" : {
+		"1.0" : [
+			"Initial release"
+		]
 	},
-	"compatibility" :
-	{
+	"compatibility" : {
 		"min" : "1.4.0"
 	},
-	"depends" :
-	[
+	"depends" : [
 		"hota.highlandsterrain"
 	],
-	"factions" :
-	[
+	"factions" : [
 		"config/terrain/highTerrain.json"
 	]
 }

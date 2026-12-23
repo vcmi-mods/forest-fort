@@ -1,10 +1,8 @@
 {
-	"fodevek" : 
-	{
+	"fodevek" : {
 		"class" : "fomystic",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Devek",
 			"biography" : "Devek is one of the most intelligent mystics. He has an insatiable thirst for knowledge and has perfected ancient techniques that allow him to access mana reserves greater than others can amass. He believes that the true essence of magic can be captured by combining structured knowledge with natural intuition.",
 			"specialty" : {
@@ -13,25 +11,33 @@
 				"name" : "Intelligence"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "forest-fort/heroes/devek/spec-small.png",
 			"specialtyLarge" : "forest-fort/heroes/devek/spec-large.png",
 			"large" : "forest-fort/heroes/devek/portrait-large.png",
 			"small" : "forest-fort/heroes/devek/portrait-small.png"
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"haste"
 		],
-		"army" :
-		[
-			{ "creature" : "Hobbit", "min" : 10, "max" : 15 },
-			{ "creature" : "ForestWarrior", "min" : 6, "max" : 9 },
-			{ "creature" : "WaterNymph", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "Hobbit",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "ForestWarrior",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "WaterNymph",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "mysticism"

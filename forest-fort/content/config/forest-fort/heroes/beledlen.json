@@ -1,38 +1,43 @@
 {
-	"fobeledlen" : 
-	{
+	"fobeledlen" : {
 		"class" : "fomystic",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Beledlen",
 			"biography" : "Unlike other mystics, Beledlen has a rather explosive temper, which, combined with his magical aura, affects everyone around him. This makes him a rather unusual individual among the peaceful creatures inhabiting the forest forts. His combat skills are legendary.",
-			"specialty" : 
-			{
+			"specialty" : {
 				"description" : "At the beginning of combat, all units commanded by the hero gain bloodlust for 10 turns.",
 				"tooltip" : "Combat Bonus: Blood frenzy",
 				"name" : "Blood frenzy"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "forest-fort/heroes/beledlen/spec-small.png",
 			"specialtyLarge" : "forest-fort/heroes/beledlen/spec-large.png",
 			"large" : "forest-fort/heroes/beledlen/portrait-large.png",
 			"small" : "forest-fort/heroes/beledlen/portrait-small.png"
 		},
-		"spellbook" :
-		[
-			"lightningBolt"		
-               ],
-               "army" :
-		[
-			{ "creature" : "Hobbit", "min" : 10, "max" : 15 },
-			{ "creature" : "ForestWarrior", "min" : 6, "max" : 9 },
-			{ "creature" : "WaterNymph", "min" : 4, "max" : 6}
+		"spellbook" : [
+			"lightningBolt"
 		],
-		"skills" :
-		[
+		"army" : [
+			{
+				"creature" : "Hobbit",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "ForestWarrior",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "WaterNymph",
+				"min" : 4,
+				"max" : 6
+			}
+		],
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "mysticism"
@@ -51,6 +56,6 @@
 					"valueType" : "BASE_NUMBER"
 				}
 			}
-		}		
+		}
 	}
 }

@@ -1,10 +1,8 @@
 {
-	"fokitty" : 
-	{
+	"fokitty" : {
 		"class" : "fosorceress",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Kitty",
 			"biography" : "Kitty has earned the nickname Tremble among the sorceresses due to her supposed shyness. However, this is not entirely true, as it is the other sorceresses who avoid her rather than her. This stems from widespread envy, as she can cast spells in a much more effective than others.",
 			"specialty" : {
@@ -13,26 +11,34 @@
 				"name" : "-2 Spell Cost"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "forest-fort/heroes/kitty/spec-small.png",
 			"specialtyLarge" : "forest-fort/heroes/kitty/spec-large.png",
 			"large" : "forest-fort/heroes/kitty/portrait-large.png",
 			"small" : "forest-fort/heroes/kitty/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"meteorShower"
 		],
-		"army" :
-		[
-			{ "creature" : "Hobbit", "min" : 10, "max" : 15 },
-			{ "creature" : "ForestWarrior", "min" : 6, "max" : 9 },
-			{ "creature" : "WaterNymph", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "Hobbit",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "ForestWarrior",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "WaterNymph",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"

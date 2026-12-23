@@ -1,44 +1,40 @@
 {
-	"WaterNymph":
-	{
-		"name" :
-		{
+	"WaterNymph" : {
+		"name" : {
 			"plural" : "Water nymphs",
 			"singular" : "Water nymph"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 25,
-			 "min" : 12
+		"advMapAmount" : {
+			"max" : 25,
+			"min" : 12
 		},
 		"faction" : "forest-fort",
 		"aiValue" : 331,
 		"attack" : 8,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 200
 		},
-		"damage" :
-		{
-			 "max" : 5,
-			 "min" : 3
+		"damage" : {
+			"max" : 5,
+			"min" : 3
 		},
 		"defense" : 10,
 		"fightValue" : 328,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "forest-fort/battle/WaterNymph.def",
-			"animationTime" : { "attack" : 1,  "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "forest-fort/map/WaterNymph.def",
 			"iconSmall" : "forest-fort/iconsSmall/WaterNymph.bmp",
 			"iconLarge" : "forest-fort/iconsBig/WaterNymph.bmp",
 			"timeBetweenFidgets" : 1,
-			"missile" :
-			{
-				"projectile": "PELFX.DEF",
+			"missile" : {
+				"projectile" : "PELFX.DEF",
 				"attackClimaxFrame" : 11,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 32,
 					"upperY" : -77,
 					"middleX" : 40,
@@ -46,20 +42,31 @@
 					"lowerX" : 18,
 					"lowerY" : -55
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
 		},
-            "hasDoubleWeek": true,
+		"hasDoubleWeek" : true,
 		"shots" : 12,
 		"growth" : 6,
 		"hitPoints" : 30,
 		"level" : 3,
-		"upgrades":
-		[
+		"upgrades" : [
 			"BlueNymph"
 		],
-		"sound" :
-		{
+		"sound" : {
 			"attack" : "forest-fort/SORCATTK.wav",
 			"defend" : "forest-fort/SORCDFND.wav",
 			"killed" : "forest-fort/SORCKILL.wav",
@@ -68,16 +75,15 @@
 			"wince" : "forest-fort/SORCWNCE.wav"
 		},
 		"speed" : 5,
-                "abilities" :
-                {
+		"abilities" : {
 			"canShoot" : {
 				"type" : "SHOOTER"
 			},
 			"limitedShoot" : {
 				"type" : "LIMITED_SHOOTING_RANGE",
 				"val" : 10
-			}, 
-	         "iceBoltImmunity" : {
+			},
+			"iceBoltImmunity" : {
 				"type" : "SPELL_IMMUNITY",
 				"subtype" : "spell.iceBolt"
 			},
@@ -86,48 +92,97 @@
 				"subtype" : "spell.frostRing"
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 1, 2, 2, 3, 3, 4, 4, 5, 5 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 1, 2, 2, 3, 3, 4, 4, 5, 5 ]
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 2]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
 			}
 		]
 	}

@@ -1,10 +1,8 @@
 {
-	"fonarva" :
-	{
+	"fonarva" : {
 		"class" : "fosorceress",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Narva",
 			"biography" : "Narva is one of the few people who managed to stop the aging process through magic and significantly increase their vitality. Her troops also benefit from her power, which has a very positive effect on reducing mortality, whether due to illness or wounds.",
 			"specialty" : {
@@ -13,27 +11,34 @@
 				"name" : "Fountain of Life"
 			}
 		},
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "forest-fort/heroes/narva/spec-small.png",
 			"specialtyLarge" : "forest-fort/heroes/narva/spec-large.png",
 			"large" : "forest-fort/heroes/narva/portrait-large.png",
 			"small" : "forest-fort/heroes/narva/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"airShield"
 		],
-                "army" :
-		[
-			{ "creature" : "Hobbit", "min" : 10, "max" : 15 },
-			{ "creature" : "ForestWarrior", "min" : 6, "max" : 9 },
-			{ "creature" : "WaterNymph", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "Hobbit",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "ForestWarrior",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "WaterNymph",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" : 
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"

@@ -1,38 +1,43 @@
 {
-	"focraig" :
-	{
+	"focraig" : {
 		"class" : "fomystic",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Craig",
 			"biography" : "Craig has always bravely resisted the forces of both Avlee and Erathia, because, in his opinion, regardless of the fine slogans of both nations, independence is paramount. Craig is known for creating the finest armor reinforced with spells.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Increases Armorer skill by 5% for each experience level reached.",
 				"tooltip" : "Armorer Bonus",
 				"name" : "Armorer"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "forest-fort/heroes/craig/spec-small.png",
 			"specialtyLarge" : "forest-fort/heroes/craig/spec-large.png",
 			"large" : "forest-fort/heroes/craig/portrait-large.png",
 			"small" : "forest-fort/heroes/craig/portrait-small.png"
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"shield"
 		],
-		"army" :
-		[
-			{ "creature" : "Hobbit", "min" : 10, "max" : 15 },
-			{ "creature" : "ForestWarrior", "min" : 6, "max" : 9 },
-			{ "creature" : "WaterNymph", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "Hobbit",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "ForestWarrior",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "WaterNymph",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" : 
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "mysticism"

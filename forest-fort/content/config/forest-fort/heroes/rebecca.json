@@ -1,39 +1,44 @@
 {
-	"forebecca" :
-	{
+	"forebecca" : {
 		"class" : "fosorceress",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Rebecca",
 			"biography" : "Rebecca is one of the most famous sorceresses and participated in the War of Succession, siding with Roland. She was personally acquainted with Gem, but their paths diverged after some time. She is currently researching magic capable of overcoming any natural resistance.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "All creatures on the battlefield lose their natural resistance to spells.",
 				"tooltip" : "Loss of Resistance",
 				"name" : "Loss of Resistance"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "forest-fort/heroes/rebecca/spec-small.png",
 			"specialtyLarge" : "forest-fort/heroes/rebecca/spec-large.png",
 			"large" : "forest-fort/heroes/rebecca/portrait-large.png",
 			"small" : "forest-fort/heroes/rebecca/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"chainLightning"
 		],
-                "army" :
-		[
-			{ "creature" : "Hobbit", "min" : 10, "max" : 15 },
-			{ "creature" : "ForestWarrior", "min" : 6, "max" : 9 },
-			{ "creature" : "WaterNymph", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "Hobbit",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "ForestWarrior",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "WaterNymph",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "advanced",
 				"skill" : "wisdom"

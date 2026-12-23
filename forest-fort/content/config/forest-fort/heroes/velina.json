@@ -1,40 +1,44 @@
 {
-	"fovelina" : 
-	{
+	"fovelina" : {
 		"class" : "fosorceress",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Velina",
-			"biography" : "Velina is fascinated by fire, light, and the Sun. She longs to spread warmth and a radiance that cannot be extinguished. Other sorceresses don't understand her obsession with this, but they have often seen Velina eliminate dangerous opponents from combat by blinding them with her power.", 
-			"specialty" :
-			{
+			"biography" : "Velina is fascinated by fire, light, and the Sun. She longs to spread warmth and a radiance that cannot be extinguished. Other sorceresses don't understand her obsession with this, but they have often seen Velina eliminate dangerous opponents from combat by blinding them with her power.",
+			"specialty" : {
 				"description" : "Casts Blind with an increased effect depending on the hero's level compared to the target unit's level.",
 				"tooltip" : "Blind bonus",
 				"name" : "Blind"
 			}
 		},
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "forest-fort/heroes/velina/spec-small.png",
 			"specialtyLarge" : "forest-fort/heroes/velina/spec-large.png",
 			"large" : "forest-fort/heroes/velina/portrait-large.png",
 			"small" : "forest-fort/heroes/velina/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"blind"
 		],
-		"army" :
-		[
-			{ "creature" : "Hobbit", "min" : 10, "max" : 15 },
-			{ "creature" : "ForestWarrior", "min" : 6, "max" : 9 },
-			{ "creature" : "WaterNymph", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "Hobbit",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "ForestWarrior",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "WaterNymph",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"

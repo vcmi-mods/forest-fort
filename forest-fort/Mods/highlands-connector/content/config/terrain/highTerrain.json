@@ -1,6 +1,5 @@
 {
-	"forest-fort:forest-fort" :
-	{
-		"nativeTerrain": "highlands"
+	"forest-fort:forest-fort" : {
+		"nativeTerrain" : "highlands"
 	}
 }

@@ -1,39 +1,43 @@
 {
-	"fobrunn" :
-	{
+	"fobrunn" : {
 		"class" : "fomystic",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Brunn",
 			"biography" : "Brunn was one of the first dwarves to trust Beldorn and decided to prepare for the impending doom by hoarding gold. He even tried to convince Ufretin to abandon AvLee, knowing that deep down he distrusted the elves. However, Ufretin was too loyal to his homeland.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Provides 350 gold per day.",
 				"tooltip" : "Provides gold",
 				"name" : "350 gold pieces"
 			}
 		},
-		"images" :
-		{
-	 		
+		"images" : {
 			"specialtySmall" : "forest-fort/heroes/brunn/spec-small.png",
 			"specialtyLarge" : "forest-fort/heroes/brunn/spec-large.png",
 			"large" : "forest-fort/heroes/brunn/portrait-large.png",
 			"small" : "forest-fort/heroes/brunn/portrait-small.png"
 		},
-		"spellbook" :
-		[
-		       "fireWall"
+		"spellbook" : [
+			"fireWall"
 		],
-		"army" :
-		[
-			{ "creature" : "Hobbit", "min" : 10, "max" : 15 },
-			{ "creature" : "ForestWarrior", "min" : 6, "max" : 9 },
-			{ "creature" : "WaterNymph", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "Hobbit",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "ForestWarrior",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "WaterNymph",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "mysticism"
@@ -51,6 +55,6 @@
 					"val" : 350
 				}
 			}
-		}	
+		}
 	}
 }

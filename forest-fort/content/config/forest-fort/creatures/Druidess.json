@@ -1,13 +1,10 @@
 {
-	"Druidess":
-	{
-		"name" :
-		{
+	"Druidess" : {
+		"name" : {
 			"plural" : "Druidesses",
 			"singular" : "Druidess"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 12,
 			"min" : 5
 		},
@@ -15,31 +12,30 @@
 		"aiValue" : 1110,
 		"attack" : 14,
 		"hasDoubleWeek" : true,
-                "cost" :
-		{
+		"cost" : {
 			"gold" : 850
 		},
-		"damage" :
-		{
+		"damage" : {
 			"max" : 20,
 			"min" : 16
 		},
 		"defense" : 16,
 		"fightValue" : 1152,
 		"horde" : 6,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "forest-fort/battle/Druidess.def",
-			"animationTime" : { "attack" : 1,  "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "forest-fort/map/Druidess.def",
 			"iconSmall" : "forest-fort/iconsSmall/Druidess.bmp",
 			"iconLarge" : "forest-fort/iconsBig/Druidess.bmp",
 			"timeBetweenFidgets" : 1,
-			"missile" :
-			{
+			"missile" : {
 				"projectile" : "CPRZEAX.DEF",
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 41,
 					"upperY" : -92,
 					"middleX" : 58,
@@ -48,124 +44,197 @@
 					"lowerY" : -14
 				},
 				"attackClimaxFrame" : 8,
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
 		},
 
 		"growth" : 2,
 		"hitPoints" : 90,
-              	"level" : 6,
+		"level" : 6,
 		"shots" : 12,
-		"upgrades":
-		[
+		"upgrades" : [
 			"Archdruidess"
 		],
-		"sound" :
-		{
-			"attack": "ZELTATTK.wav",
-			"defend": "forest-fort/DRYDDFND.wav",
-			"killed": "forest-fort/DRYDKILL.wav",
-			"move": "ZELTMOVE.wav",
-			"shoot": "ZELTSHOT.wav",
-			"wince": "forest-fort/DRYDWNCE.wav"
+		"sound" : {
+			"attack" : "ZELTATTK.wav",
+			"defend" : "forest-fort/DRYDDFND.wav",
+			"killed" : "forest-fort/DRYDKILL.wav",
+			"move" : "ZELTMOVE.wav",
+			"shoot" : "ZELTSHOT.wav",
+			"wince" : "forest-fort/DRYDWNCE.wav"
 		},
 		"speed" : 7,
-		"abilities" :
-		{
-		"shooter" :
-			{
+		"abilities" : {
+			"shooter" : {
 				"type" : "SHOOTER"
-                        },
-		"limitedShoot" : {
+			},
+			"limitedShoot" : {
 				"type" : "LIMITED_SHOOTING_RANGE",
 				"val" : 10
 			},
-		"castsAmount" :
-			{
+			"castsAmount" : {
 				"type" : "CASTS",
 				"val" : 5
 			},
-			"enchant" :
-			{
+			"enchant" : {
 				"type" : "CREATURE_ENCHANT_POWER",
 				"val" : 2
 			},
-			"spellpower" :
-			{
+			"spellpower" : {
 				"type" : "CREATURE_SPELL_POWER",
 				"val" : 100
-			},		    	
-			"canCast" :
-			{
+			},
+			"canCast" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.haste",
 				"val" : 1
 			},
-			"castsbless" :
-			{
+			"castsbless" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.bless",
 				"val" : 1
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 2, 3, 4, 4, 5, 6, 7, 8, 9 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 2, 2, 3, 4, 5, 6, 7, 8, 9 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 8, 9 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 2, 3, 4, 5, 5, 6, 7, 8 ]
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 1 ]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
 			},
 			{
-				"bonus" : 
-				{ 
-					"subtype" : "spell.weakness", 
-					"type" : "SPELL_AFTER_ATTACK" 
+				"bonus" : {
+					"subtype" : "spell.weakness",
+					"type" : "SPELL_AFTER_ATTACK"
 				},
-				"values" : [ 7, 14, 21, 28, 35, 42, 49, 56, 63, 70 ]
+				"values" : [
+					7,
+					14,
+					21,
+					28,
+					35,
+					42,
+					49,
+					56,
+					63,
+					70
+				]
 			},
 			{
-				"bonus" : 
-				{ 
-					"subtype" : "spell.disruptingRay", 
-					"type" : "SPELL_AFTER_ATTACK" 
+				"bonus" : {
+					"subtype" : "spell.disruptingRay",
+					"type" : "SPELL_AFTER_ATTACK"
 				},
-				"values" : [ 7, 14, 21, 28, 35, 42, 49, 56, 63, 70 ]
+				"values" : [
+					7,
+					14,
+					21,
+					28,
+					35,
+					42,
+					49,
+					56,
+					63,
+					70
+				]
 			}
 		]
 	}

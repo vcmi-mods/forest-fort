@@ -1,10 +1,7 @@
 {
-	"forest-fort" :
-	{
-		"town" :
-		{
-			"siege" :
-			{
+	"forest-fort" : {
+		"town" : {
+			"siege" : {
 				"shooter" : "Hobbit",
 				"imagePrefix" : "forest-fort/siege/SGPR",
 				"towerIconSmall" : "forest-fort/icons/towerSmall",

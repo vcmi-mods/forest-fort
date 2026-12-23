@@ -1,10 +1,8 @@
 {
-	"fobulinar" : 
-	{
+	"fobulinar" : {
 		"class" : "fomystic",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Bulinar",
 			"biography" : "Bulinar has always had a natural talent for magic, especially combat spells. However, he is a very friendly and calm person, and so he uses his abilities only when absolutely necessary.",
 			"specialty" : {
@@ -13,25 +11,33 @@
 				"name" : "Sorcery"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "forest-fort/heroes/bulinar/spec-small.png",
 			"specialtyLarge" : "forest-fort/heroes/bulinar/spec-large.png",
 			"large" : "forest-fort/heroes/bulinar/portrait-large.png",
 			"small" : "forest-fort/heroes/bulinar/portrait-small.png"
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"iceBolt"
 		],
-		"army" :
-		[
-			{ "creature" : "Hobbit", "min" : 10, "max" : 15 },
-			{ "creature" : "ForestWarrior", "min" : 6, "max" : 9 },
-			{ "creature" : "WaterNymph", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "Hobbit",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "ForestWarrior",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "WaterNymph",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "mysticism"

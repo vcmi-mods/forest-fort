@@ -1,38 +1,43 @@
 {
-	"fovianne" : 
-	{
+	"fovianne" : {
 		"class" : "fosorceress",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Vianne",
 			"biography" : "Vianne refuses to talk about herself or her past and is angry when asked about it. Despite her secretive nature, she is a talented sorceress who can work well with others. She dreams of becoming a teacher so she can train dryads in the use of magic.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Increases the speed of Field and Sunny dryads by 1, and upon reaching level 4, also increases their attack and defense.",
 				"tooltip" : "Field dryads bonus",
 				"name" : "Field dryads"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "forest-fort/heroes/vianne/spec-small.png",
 			"specialtyLarge" : "forest-fort/heroes/vianne/spec-large.png",
 			"large" : "forest-fort/heroes/vianne/portrait-large.png",
 			"small" : "forest-fort/heroes/vianne/portrait-small.png"
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"cure"
 		],
-		"army" :
-		[
-			{ "creature" : "Hobbit", "min" : 10, "max" : 15 },
-			{ "creature" : "ForestWarrior", "min" : 6, "max" : 9 },
-			{ "creature" : "WaterNymph", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "Hobbit",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "ForestWarrior",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "WaterNymph",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -44,6 +49,6 @@
 		],
 		"specialty" : {
 			"creature" : "FieldDryad"
-		}			
+		}
 	}
 }

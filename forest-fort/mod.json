@@ -24,18 +24,15 @@
 			"translation/forest-fort/russian.json"
 		]
 	},
-	"factions" :
-	[
+	"factions" : [
 		"config/forest-fort/town/buildings.json",
 		"config/forest-fort/town/faction.json",
 		"config/forest-fort/town/siege.json",
 		"config/forest-fort/town/spells.json",
 		"config/forest-fort/town/structures.json",
 		"config/forest-fort/town/puzzle.json"
-
 	],
-	"creatures" :
-	[
+	"creatures" : [
 		"config/forest-fort/creatures/Hobbit.json",
 		"config/forest-fort/creatures/BattleHobbit.json",
 		"config/forest-fort/creatures/ForestWarrior.json",
@@ -43,7 +40,7 @@
 		"config/forest-fort/creatures/WaterNymph.json",
 		"config/forest-fort/creatures/BlueNymph.json",
 		"config/forest-fort/creatures/FieldDryad.json",
-		"config/forest-fort/creatures/SunnyDryad.json",		
+		"config/forest-fort/creatures/SunnyDryad.json",
 		"config/forest-fort/creatures/ScarletEagle.json",
 		"config/forest-fort/creatures/WhiteEagle.json",
 		"config/forest-fort/creatures/Druidess.json",
@@ -51,17 +48,13 @@
 		"config/forest-fort/creatures/MountainGorynych.json",
 		"config/forest-fort/creatures/MysticalGorynych.json",
 		"config/forest-fort/creatures/Forestprophet.json"
-
 	],
-	"heroClasses" :
-	[
+	"heroClasses" : [
 		"config/forest-fort/classes/mystic.json",
 		"config/forest-fort/classes/sorceress.json"
-
 	],
 
-	"heroes" :
-	[
+	"heroes" : [
 		"config/forest-fort/heroes/beldorn.json",
 		"config/forest-fort/heroes/beledlen.json",
 		"config/forest-fort/heroes/brunn.json",
@@ -82,6 +75,10 @@
 		"config/forest-fort/heroes/velina.json",
 		"config/forest-fort/heroes/vianne.json"
 	],
-	"objects" : [ "config/forest-fort/dwellings.json" ],
-	"spells" : [ "config/forest-fort/spells/moat.json" ]
+	"objects" : [
+		"config/forest-fort/dwellings.json"
+	],
+	"spells" : [
+		"config/forest-fort/spells/moat.json"
+	]
 }

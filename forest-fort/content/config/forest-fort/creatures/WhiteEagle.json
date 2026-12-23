@@ -1,69 +1,62 @@
 {
-	"WhiteEagle":
-	{
-		"name" :
-		{
+	"WhiteEagle" : {
+		"name" : {
 			"plural" : "White eagles",
 			"singular" : "White eagle"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 12,
-			 "min" : 8
+		"advMapAmount" : {
+			"max" : 12,
+			"min" : 8
 		},
 		"faction" : "forest-fort",
 		"aiValue" : 613,
 		"attack" : 14,
 		"doubleWide" : true,
-                "cost" :
-		{
+		"cost" : {
 			"gold" : 550
 		},
-		"damage" :
-		{
-			 "max" : 18,
-			 "min" : 15
+		"damage" : {
+			"max" : 18,
+			"min" : 15
 		},
 		"defense" : 13,
 		"fightValue" : 582,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "forest-fort/battle/WhiteEagle.def",
-			"animationTime" : { "attack" : 1,  "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "forest-fort/map/WhiteEagle.def",
 			"iconSmall" : "forest-fort/iconsSmall/WhiteEagle.bmp",
 			"iconLarge" : "forest-fort/iconsBig/WhiteEagle.bmp",
 			"timeBetweenFidgets" : 1
-        },
+		},
 		"growth" : 3,
 		"hitPoints" : 60,
 		"level" : 5,
-		
-		"sound" :
-		{
-			"attack": "TBRDATTK.wav",
-			"defend": "TBRDDFND.wav",
-			"killed": "TBRDKILL.wav",
-			"move": "TBRDMOVE.wav",
-			"wince": "TBRDWNCE.wav"
+
+		"sound" : {
+			"attack" : "TBRDATTK.wav",
+			"defend" : "TBRDDFND.wav",
+			"killed" : "TBRDKILL.wav",
+			"move" : "TBRDMOVE.wav",
+			"wince" : "TBRDWNCE.wav"
 		},
 		"speed" : 12,
-		"abilities" :
-		{
-			"canFly" : 
-			{
+		"abilities" : {
+			"canFly" : {
 				"type" : "FLYING"
 			},
 			"slowImmunity" : {
 				"type" : "SPELL_IMMUNITY",
 				"subtype" : "slow"
 			},
-			"fearless":
-			{
-				"type" : "FEARLESS", 	
-                        },
-			"positiveMorale" :
-			{
+			"fearless" : {
+				"type" : "FEARLESS"
+			},
+			"positiveMorale" : {
 				"type" : "MORALE",
 				"val" : 1,
 				"valueType" : "INDEPENDENT_MAX"
@@ -72,49 +65,97 @@
 				"type" : "FIRST_STRIKE"
 			}
 		},
-		"stackExperience" :
- 
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 1, 2, 3, 4, 5, 5, 6, 7, 8 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 2, 3, 3, 4, 4, 6, 6, 7, 8 ]
+				"values" : [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 1, 2, 2, 3, 4, 4, 5, 6, 7, 7 ]
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 2, 3, 3, 4, 5, 6, 6, 7 ]
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 2]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
 			}
 		]
 	}

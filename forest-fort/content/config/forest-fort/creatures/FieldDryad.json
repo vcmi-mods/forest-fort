@@ -1,40 +1,33 @@
 {
-	"FieldDryad":
-	{
-		"name" :
-		{
+	"FieldDryad" : {
+		"name" : {
 			"plural" : "Field dryads",
 			"singular" : "Field dryad"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 20,
 			"min" : 10
 		},
 		"faction" : "forest-fort",
 		"aiValue" : 452,
 		"attack" : 10,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 250
 		},
-		"damage" :
-		{
+		"damage" : {
 			"max" : 10,
 			"min" : 7
 		},
 		"defense" : 10,
 		"fightValue" : 466,
-                "horde" : 3,
-		"graphics" :
-		{
+		"horde" : 3,
+		"graphics" : {
 			"animation" : "forest-fort/battle/FieldDryad.def",
 			"map" : "forest-fort/map/FieldDryad.def",
 			"iconSmall" : "forest-fort/iconsSmall/FieldDryad.bmp",
 			"iconLarge" : "forest-fort/iconsBig/FieldDryad.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1.25,
 				"attack" : 1,
 				"idle" : 10
@@ -43,90 +36,130 @@
 		"growth" : 5,
 		"hitPoints" : 30,
 		"level" : 4,
-		"upgrades":
-		[
+		"upgrades" : [
 			"SunnyDryad"
 		],
-		"sound" :
-		{
+		"sound" : {
 			"attack" : "forest-fort/DRYDATTK.wav",
 			"defend" : "forest-fort/DRYDDFND.wav",
 			"killed" : "forest-fort/DRYDKILL.wav",
 			"move" : "forest-fort/DRYDMOVE.wav",
 			"wince" : "forest-fort/DRYDWNCE.wav"
- 		},
+		},
 		"speed" : 8,
-		"abilities" :
-		{
-			"canFly" : 
-			{
+		"abilities" : {
+			"canFly" : {
 				"type" : "FLYING"
 			},
-			"castsAmount" :
-			{
+			"castsAmount" : {
 				"type" : "CASTS",
 				"val" : 2
 			},
-			"enchant" :
-			{
+			"enchant" : {
 				"type" : "CREATURE_ENCHANT_POWER",
 				"val" : 1
 			},
-			"spellpower" :
-			{
+			"spellpower" : {
 				"type" : "CREATURE_SPELL_POWER",
 				"val" : 100
-			},		    	
-			"canCast" :
-			{
+			},
+			"canCast" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.cure",
 				"val" : 1
 			}
-	    },
-		"stackExperience" :
- 
-		[
+		},
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 2, 2, 3, 4, 5, 6, 6, 7, 8 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 2, 2, 3, 4, 4, 5, 6, 7, 8 ]
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 4 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "RETURN_AFTER_STRIKE"
 				},
-				"values" : [ false, false, false, true, true, true, true, true, true, true ]
+				"values" : [
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
 			}
 		]
 	}

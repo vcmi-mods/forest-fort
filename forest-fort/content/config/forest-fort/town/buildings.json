@@ -1,27 +1,20 @@
 {
-	"forest-fort" :
-	{
-		"town" :
-		{
-			"buildings" :
-			{
-				"mageGuild1" :
-				{
+	"forest-fort" : {
+		"town" : {
+			"buildings" : {
+				"mageGuild1" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 1",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"ore" : 5,
 						"gold" : 2000
-					},
+					}
 				},
-				"mageGuild2" :
-				{
+				"mageGuild2" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 2",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 4,
 						"ore" : 5,
@@ -32,12 +25,10 @@
 					},
 					"upgrades" : "mageGuild1"
 				},
-				"mageGuild3" :
-				{
+				"mageGuild3" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 3",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 6,
 						"ore" : 5,
@@ -48,12 +39,10 @@
 					},
 					"upgrades" : "mageGuild2"
 				},
-				"mageGuild4" : 
-				{
+				"mageGuild4" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 4",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 8,
 						"ore" : 5,
@@ -64,12 +53,10 @@
 					},
 					"upgrades" : "mageGuild3"
 				},
-				"mageGuild5" :
-				{
+				"mageGuild5" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 5",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 10,
 						"ore" : 5,
@@ -80,126 +67,121 @@
 					},
 					"upgrades" : "mageGuild4"
 				},
-				"tavern" :
-				{
+				"tavern" : {
 					"name" : "Tavern",
 					"description" : "The Tavern increases morale for troops defending the city.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
+					}
 				},
-				"fort" :
-				{
+				"fort" : {
 					"name" : "Fort",
 					"description" : "The Fort provides your town with defensive walls.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"ore" : 20,
 						"gold" : 5000
-					},
+					}
 				},
-				"citadel" :
-				{
+				"citadel" : {
 					"name" : "Citadel",
 					"description" : "Including a 50% increase to base creature growth, the Citadel adds a keep, and other terrain obstacles, to a town's defenses.",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 2500
 					},
 					"upgrades" : "fort"
 				},
-				"castle" :
-				{
+				"castle" : {
 					"name" : "Castle",
 					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 10,
 						"ore" : 10,
 						"gold" : 5000
 					},
 					"upgrades" : "citadel"
 				},
-				"villageHall" :
-				{
+				"villageHall" : {
 					"name" : "Village Hall",
 					"description" : "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day.",
 					"mode" : "auto"
 				},
-				"townHall" :
-				{
+				"townHall" : {
 					"name" : "Town Hall",
 					"description" : "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 2500
 					},
-					"requires" : [ "tavern" ],
+					"requires" : [
+						"tavern"
+					],
 					"upgrades" : "villageHall"
 				},
-				"cityHall" :
-				{
+				"cityHall" : {
 					"name" : "City Hall",
 					"description" : "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 5000
 					},
-					"requires" : [ "allOf", [ "mageGuild1" ], [ "blacksmith" ], [ "marketplace" ] ],
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"marketplace"
+						]
+					],
 					"upgrades" : "townHall"
 				},
-				"capitol" :
-				{
+				"capitol" : {
 					"name" : "Capitol",
 					"description" : "The Capitol earns your kingdom 4000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 10000
 					},
-					"requires" : [ "castle" ],
+					"requires" : [
+						"castle"
+					],
 					"upgrades" : "cityHall"
 				},
-				"marketplace" :
-				{
+				"marketplace" : {
 					"name" : "Marketplace",
 					"description" : "With the Marketplace, you can buy and sell resources (exchange rates increase with each Marketplace you own).",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
+					}
 				},
-				"resourceSilo" :
-				{
+				"resourceSilo" : {
 					"description" : "The Resource Silo provides you with an additional +1 crystal each day.",
 					"name" : "Resource Silo",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 5000
 					},
 					"produce" : {
 						"crystal" : 1
 					},
-					"requires" : [ "marketplace" ],
+					"requires" : [
+						"marketplace"
+					]
 				},
-				"blacksmith" :
-				{
+				"blacksmith" : {
 					"description" : "The Blacksmith provides your armies with First Aid Tents.",
 					"name" : "Blacksmith",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
 					},
-					"warMachine" : "firstAidTent",
+					"warMachine" : "firstAidTent"
 				},
-				"horde1" :
-				{
+				"horde1" : {
 					"description" : "Arsenal increase production of Forest warriors by 6 per week.",
 					"name" : "Arsenal",
 					"cost" : {
@@ -207,19 +189,19 @@
 					},
 					"upgrades" : "dwellingLvl2"
 				},
-				"horde1Upgr" :
-				{
+				"horde1Upgr" : {
 					"description" : "Arsenal increase production of Forest warriors and Forest soldiers by 6 per week.",
 					"name" : "Arsenal",
 					"cost" : {
 						"gold" : 1000
 					},
 					"upgrades" : "dwellingUpLvl2",
-					"requires" : [ "horde1" ],
+					"requires" : [
+						"horde1"
+					],
 					"mode" : "auto"
 				},
-				"special1" :
-				{
+				"special1" : {
 					"description" : "Stone circle give an additional spells in the mages guild.",
 					"type" : "library",
 					"name" : "Stone circle",
@@ -227,28 +209,47 @@
 						"ore" : 10,
 						"gold" : 1000
 					},
-					"requires" :["allOf", ["fort"], ["mageGuild1"] ],
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"mageGuild1"
+						]
+					]
 				},
-				"special2" :
-				{
+				"special2" : {
 					"description" : "The University allows heroes to acquire the Science, Spell Learning, Magic Talent, and Intelligence abilities for a fee.",
 					"name" : "University",
 					"cost" : {
 						"wood" : 10,
 						"gold" : 4000
 					},
-					"requires" :["allOf", ["fort"], [ "marketplace" ], ["mageGuild1"] ],
-					"marketModes" : ["resource-skill"],
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"mageGuild1"
+						]
+					],
+					"marketModes" : [
+						"resource-skill"
+					],
 					"marketOffer" : [
 						"learning",
 						"scholar",
 						"sorcery",
 						"intelligence"
-					],
+					]
 				},
-                               "special3" : 
-				{
-				        "description" : "The alabaster unicorn gives the hero 1,500 experience points at once.",
+				"special3" : {
+					"description" : "The alabaster unicorn gives the hero 1,500 experience points at once.",
 					"name" : "Alabaster unicorn",
 					"configuration" : {
 						"visitMode" : "hero",
@@ -264,10 +265,17 @@
 						"gems" : 1,
 						"gold" : 1500
 					},
-                                       "requires" :["allOf", ["fort"], ["mageGuild2"] ],
-				},	
-				 "special4" : 
-				{
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"mageGuild2"
+						]
+					]
+				},
+				"special4" : {
 					"description" : "Mystical garden grants the hero defending the city an additional 20 mana.",
 					"name" : "Mystical garden",
 					"bonuses" : [
@@ -276,15 +284,21 @@
 							"val" : 20
 						}
 					],
-					"cost" : 
-					{
+					"cost" : {
 						"gems" : 5,
 						"gold" : 1000
 					},
-                                        "requires" :["allOf", ["fort"], ["mageGuild2"] ],
-				},	
-                              "grail" :
-				{
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"mageGuild2"
+						]
+					]
+				},
+				"grail" : {
 					"description" : "The Mana crystal increases weekly unit growth by 50%, provides 5000 gold per day, and increases the Power of the garrison hero by +8 during siege. At the start of a new day, all heroes regain 100% of their mana points.",
 					"name" : "Mana crystal",
 					"bonuses" : [
@@ -301,60 +315,76 @@
 					],
 					"mode" : "grail"
 				},
-				"dwellingLvl1" :
-				{
+				"dwellingLvl1" : {
 					"description" : "Slingers park allows you to recruit Hobbits.",
 					"name" : "Slingers park",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 500,
 						"wood" : 5,
 						"ore" : 5
 					},
-					"requires" : [ "fort" ],
+					"requires" : [
+						"fort"
+					]
 				},
-				"dwellingLvl2" :
-				{
+				"dwellingLvl2" : {
 					"description" : "Warriors' hut allows you to recruit Forest warriors.",
 					"name" : "Warriors' hut",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
 						"wood" : 5,
 						"ore" : 5
 					},
-					"requires" :["fort"] ,
+					"requires" : [
+						"fort"
+					]
 				},
-				"dwellingLvl3" :
-				{
+				"dwellingLvl3" : {
 					"description" : "Nymph's well allows you to recruit Water nymphs.",
 					"name" : "Nymph's well",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1500,
 						"wood" : 5,
 						"ore" : 5,
-                                                "gems" : 5
+						"gems" : 5
 					},
-					"requires" :["allOf", ["dwellingLvl1"], ["fort"] ],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl1"
+						],
+						[
+							"fort"
+						]
+					]
 				},
-				"dwellingLvl4" :
-				{
+				"dwellingLvl4" : {
 					"description" : "Dryad hollow allows you to recruit Field dryads.",
 					"name" : "Dryad hollow",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 2000,
 						"wood" : 10
 					},
-					"requires" : [ "allOf", ["dwellingLvl2"], ["dwellingLvl3"], ["fort"], ["blacksmith"] ],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl2"
+						],
+						[
+							"dwellingLvl3"
+						],
+						[
+							"fort"
+						],
+						[
+							"blacksmith"
+						]
+					]
 				},
-				"dwellingLvl5" :
-				{
+				"dwellingLvl5" : {
 					"description" : "Eagle's altar allows you to recruit Scarlet eagles.",
 					"name" : "Eagle's altar",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 3000,
 						"wood" : 5,
 						"ore" : 5,
@@ -363,127 +393,194 @@
 						"mercury" : 5,
 						"crystal" : 2
 					},
-					"requires" : [ "allOf",["dwellingLvl3"], ["dwellingLvl4"], ["dwellingLvl3"], ["fort"] ],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl3"
+						],
+						[
+							"dwellingLvl4"
+						],
+						[
+							"dwellingLvl3"
+						],
+						[
+							"fort"
+						]
+					]
 				},
-				"dwellingLvl6" :
-				{
+				"dwellingLvl6" : {
 					"description" : "Runic circle allows you to recruit Druidesses.",
 					"name" : "Runic circle",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 3000,
 						"wood" : 5,
 						"ore" : 10,
 						"sulfur" : 5
 					},
-					"requires" : [ "allOf", ["dwellingLvl4"], ["dwellingLvl5"],["mageGuild1"], ["fort"] ],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl4"
+						],
+						[
+							"dwellingLvl5"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"fort"
+						]
+					]
 				},
-				"dwellingLvl7" :
-				{
+				"dwellingLvl7" : {
 					"description" : "Mountain lair allows you to recruit Mountain gorynyches.",
 					"name" : "Mountain lair",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 15000,
-						"ore"  : 10,
+						"ore" : 10,
 						"crystal" : 15
 					},
-					"requires" : [ "allOf",[ "dwellingLvl6" ], ["fort"], ["mageGuild2"] ],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl6"
+						],
+						[
+							"fort"
+						],
+						[
+							"mageGuild2"
+						]
+					]
 				},
-				"dwellingUpLvl1" :
-				{
+				"dwellingUpLvl1" : {
 					"description" : "Upg. slingers park allows you to recruit Battle hobbits.",
 					"name" : "Upg. slingers park",
-					"cost" : 
-					{
-						"gold" : 1000,
-						
+					"cost" : {
+						"gold" : 1000
 					},
-					"requires" :   ["fort"],
+					"requires" : [
+						"fort"
+					],
 					"upgrades" : "dwellingLvl1"
 				},
-				"dwellingUpLvl2" :
-				{
+				"dwellingUpLvl2" : {
 					"description" : "Upg. warriors' hut allows you to recruit Forest soldiers.",
 					"name" : "Upg. warriors' hut",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 1500,
 						"wood" : 10,
-						"ore"  : 5,
+						"ore" : 5
 					},
-					"requires" :   ["fort"],
+					"requires" : [
+						"fort"
+					],
 					"upgrades" : "dwellingLvl2"
 				},
-				"dwellingUpLvl3" :
-				{
+				"dwellingUpLvl3" : {
 					"description" : "Upg. nymph's well allows you to recruit Blue nymphs.",
 					"name" : "Upg. nymph's well",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 2000,
 						"wood" : 5,
-						"ore" : 5,
+						"ore" : 5
 					},
-					"requires" :   [ "allOf", ["fort"],["dwellingUpLvl1"] ],		
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"dwellingUpLvl1"
+						]
+					],
 					"upgrades" : "dwellingLvl3"
 				},
-				"dwellingUpLvl4" :
-				{
+				"dwellingUpLvl4" : {
 					"description" : "Upg. dryad hollow allows you to recruit Sunny dryads.",
 					"name" : "Upg. dryad hollow",
-					"cost" : 
-					{	
+					"cost" : {
 						"gold" : 3000,
 						"wood" : 10
 					},
-                                        "requires" :  [ "allOf", ["dwellingUpLvl3"],["fort"] ],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingUpLvl3"
+						],
+						[
+							"fort"
+						]
+					],
 					"upgrades" : "dwellingLvl4"
 				},
-				"dwellingUpLvl5" :
-				{
-					
+				"dwellingUpLvl5" : {
 					"description" : "Upg. eagle's altar allows you to recruit White eagles.",
 					"name" : "Upg. eagle's altar",
-					"cost" : 
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 3000,
 						"ore" : 5,
 						"gems" : 5
-						
 					},
-					"requires" : [ "allOf", ["dwellingLvl6"], ["fort"]],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl6"
+						],
+						[
+							"fort"
+						]
+					],
 					"upgrades" : "dwellingLvl5"
 				},
-				"dwellingUpLvl6" :
-				{
+				"dwellingUpLvl6" : {
 					"description" : "Upg. runic circle allows you to recruit Archdruidesses.",
 					"name" : "Upg. runic circle",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 3000,
 						"ore" : 5,
-                        			"sulfur" : 5,
+						"sulfur" : 5,
 						"crystal" : 5
 					},
-					"requires" :  [ "allOf", ["dwellingUpLvl5"],["mageGuild2"], ["fort"] ],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingUpLvl5"
+						],
+						[
+							"mageGuild2"
+						],
+						[
+							"fort"
+						]
+					],
 					"upgrades" : "dwellingLvl6"
 				},
-				"dwellingUpLvl7" :
-				{
+				"dwellingUpLvl7" : {
 					"description" : "Upg. mountain lair allows you to recruit Mystical gorynyches.",
 					"name" : "Upg. mountain lair",
-					"cost" : 
-					{
-
+					"cost" : {
 						"gold" : 20000,
 						"gems" : 10,
 						"ore" : 5,
-                        "sulfur" : 10,
+						"sulfur" : 10,
 						"crystal" : 10
 					},
-					"requires" :  [ "allOf", ["dwellingUpLvl4"],["mageGuild3"], ["fort"] ],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingUpLvl4"
+						],
+						[
+							"mageGuild3"
+						],
+						[
+							"fort"
+						]
+					],
 					"upgrades" : "dwellingLvl7"
 				}
 			}

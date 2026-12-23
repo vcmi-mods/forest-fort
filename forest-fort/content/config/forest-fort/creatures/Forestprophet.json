@@ -1,7 +1,6 @@
 {
 	"forestprophet" : {
-		"name" :
-		{
+		"name" : {
 			"plural" : "Forest prophets",
 			"singular" : "Forest prophet"
 		},
@@ -54,7 +53,7 @@
 		},
 		"graphics" : {
 			"animation" : "forest-fort/battle/forestprophet.def",
-			"map"        : "forest-fort/map/forestprophet.def",
+			"map" : "forest-fort/map/forestprophet.def",
 			"iconSmall" : "forest-fort/iconsSmall/forestprophet.bmp",
 			"iconLarge" : "forest-fort/iconsBig/forestprophet.bmp",
 			"timeBetweenFidgets" : 1,
@@ -91,12 +90,12 @@
 			}
 		},
 		"sound" : {
-			"attack": "ZELTATTK.wav",
-			"defend": "ZELTDFND.wav",
-			"killed": "ZELTKILL.wav",
-			"move": "ZELTMOVE.wav",
-			"shoot": "ZELTSHOT.wav",
-			"wince": "ZELTWNCE.wav"
- 		}
+			"attack" : "ZELTATTK.wav",
+			"defend" : "ZELTDFND.wav",
+			"killed" : "ZELTKILL.wav",
+			"move" : "ZELTMOVE.wav",
+			"shoot" : "ZELTSHOT.wav",
+			"wince" : "ZELTWNCE.wav"
+		}
 	}
 }

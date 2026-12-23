@@ -1,10 +1,8 @@
 {
-	"fotina" : 
-	{
+	"fotina" : {
 		"class" : "fosorceress",
 		"female" : true,
-                 "texts" :
-		{
+		"texts" : {
 			"name" : "Tina",
 			"biography" : "Dwarf miners searching for tin pulled this hobbit girl out of a stone shell where she had been trapped for centuries. No one, including herself, knew how she got there, so the dwarves named her Tina. All that remains is to find out who she is and where she comes from.",
 			"specialty" : {
@@ -13,25 +11,33 @@
 				"name" : "Luck"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "forest-fort/heroes/tina/spec-small.png",
 			"specialtyLarge" : "forest-fort/heroes/tina/spec-large.png",
 			"large" : "forest-fort/heroes/tina/portrait-large.png",
 			"small" : "forest-fort/heroes/tina/portrait-small.png"
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"dispel"
 		],
-		"army" :
-		[
-			{ "creature" : "Hobbit", "min" : 10, "max" : 15 },
-			{ "creature" : "ForestWarrior", "min" : 6, "max" : 9 },
-			{ "creature" : "WaterNymph", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "Hobbit",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "ForestWarrior",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "WaterNymph",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -48,6 +54,6 @@
 					"val" : 1
 				}
 			}
-		}		
+		}
 	}
 }

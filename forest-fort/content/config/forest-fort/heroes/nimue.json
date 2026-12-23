@@ -1,39 +1,44 @@
 {
-	"fonimue" : 
-	{
+	"fonimue" : {
 		"class" : "fosorceress",
 		"female" : true,
-        "texts" :
-		{
+		"texts" : {
 			"name" : "Nimue",
 			"biography" : "Nimue enjoys the company of water nymphs and has a good relationship with them. She taught them the basics of combat and how to effectively defend their wells from intruders.",
-			"specialty" : 
-			{
+			"specialty" : {
 				"description" : "Increases speed of Water and Blue Nymphs by 1, and after reaching level 3, also increases their attack and defense.",
 				"tooltip" : "Water nymphs bonus",
 				"name" : "Water nymphs"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "forest-fort/heroes/nimue/spec-small.png",
 			"specialtyLarge" : "forest-fort/heroes/nimue/spec-large.png",
 			"large" : "forest-fort/heroes/nimue/portrait-large.png",
 			"small" : "forest-fort/heroes/nimue/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"frostRing"
 		],
-		"army" :
-		[
-			{ "creature" : "WaterNymph", "min" : 4, "max" : 6},
-			{ "creature" : "WaterNymph", "min" : 4, "max" : 6},
-			{ "creature" : "WaterNymph", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "WaterNymph",
+				"min" : 4,
+				"max" : 6
+			},
+			{
+				"creature" : "WaterNymph",
+				"min" : 4,
+				"max" : 6
+			},
+			{
+				"creature" : "WaterNymph",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"

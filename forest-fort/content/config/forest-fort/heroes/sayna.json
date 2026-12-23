@@ -1,39 +1,44 @@
 {
-	"fosayna" : 
-	{
+	"fosayna" : {
 		"class" : "fosorceress",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Sayna",
 			"biography" : "Sayna can strengthen the weapons of her troops using ancient techniques known only to her. This mysterious sorceress has long trained in the art of blessings and water magic, and in the past, she sailed on ships, protecting them from storms and thus This is how she made her living. She now guards the forest forts.",
-			"specialty" : 
-			{
+			"specialty" : {
 				"description" : "All units gain +1 to minimum and maximum damage.",
 				"tooltip" : "Creature Bonus: Enchanted Weapons",
 				"name" : "Enchanted Weapons"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "forest-fort/heroes/sayna/spec-small.png",
 			"specialtyLarge" : "forest-fort/heroes/sayna/spec-large.png",
 			"large" : "forest-fort/heroes/sayna/portrait-large.png",
 			"small" : "forest-fort/heroes/sayna/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"bless"
 		],
-		"army" :
-		[
-			{ "creature" : "Hobbit", "min" : 10, "max" : 15 },
-			{ "creature" : "ForestWarrior", "min" : 6, "max" : 9 },
-			{ "creature" : "WaterNymph", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "Hobbit",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "ForestWarrior",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "WaterNymph",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
